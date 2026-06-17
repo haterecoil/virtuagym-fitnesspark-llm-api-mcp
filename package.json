@@ -1,0 +1,21 @@
+{
+  "name": "virtuagym-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial MCP server for VirtuaGym — manage training plans via Claude",
+  "type": "module",
+  "bin": {
+    "virtuagym-mcp": "./src/mcp/server.ts"
+  },
+  "scripts": {
+    "setup": "bun run src/setup.ts",
+    "mcp": "bun run src/mcp/server.ts",
+    "apply": "bun run src/apply.ts",
+    "apply:dry": "bun run src/apply.ts --dry-run",
+    "cache": "bun run src/cache-activities.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "playwright": "^1.40.0",
+    "zod": "^3.23.0"
+  }
+}

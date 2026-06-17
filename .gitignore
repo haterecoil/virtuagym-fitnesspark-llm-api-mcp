@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# User credentials & session — never commit
+.env
+.env.local
+.gstack/
+
+# User-specific cache (alias mappings)
+.cache/user-mappings.json
+
+# macOS
+.DS_Store
